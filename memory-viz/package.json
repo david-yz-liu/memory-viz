@@ -68,8 +68,8 @@
         "zod": "^4.6.6"
     },
     "devDependencies": {
-        "@babel/core": "^8.0.1",
-        "@babel/preset-env": "^8.0.2",
+        "@babel/core": "^8.1.4",
+        "@babel/preset-env": "^8.1.4",
         "@babel/preset-typescript": "^8.0.1",
         "@types/jest": "^30.0.0",
         "@types/node": "^25.9.1",
