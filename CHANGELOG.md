@@ -17,6 +17,8 @@ and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### 🔧 Internal changes
 
+- Added a `.gitattributes` file to enforce Unix-style (LF) line endings for all text files
+
 ## [0.11.0] - 2026-08-12
 
 ### ✨ Enhancements

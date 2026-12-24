@@ -1,0 +1,16 @@
+# Normalize all text files to LF in the repository and in working trees,
+# regardless of the user's core.autocrlf setting.
+* text=auto eol=lf
+
+# Binary files: never normalize or diff as text.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.psd binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+*.pdf binary
