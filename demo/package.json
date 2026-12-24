@@ -55,7 +55,7 @@
         "react": "^19.2.7",
         "react-dom": "^19.2.7",
         "react-error-boundary": "^5.0.0",
-        "react-i18next": "^15.2.0",
+        "react-i18next": "^18.0.4",
         "react-resizable-panels": "^4.12.2",
         "react-zoom-pan-pinch": "^4.0.3",
         "use-debounce": "^10.1.1"
