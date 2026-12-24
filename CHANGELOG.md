@@ -18,6 +18,7 @@ and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### 🔧 Internal changes
 
 - Added a `.gitattributes` file to enforce Unix-style (LF) line endings for all text files
+- Updated `react-i18next` to v18.0.4 in the demo website
 
 ## [0.11.0] - 2026-08-12
 
