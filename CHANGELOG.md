@@ -19,6 +19,7 @@ and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - Added a `.gitattributes` file to enforce Unix-style (LF) line endings for all text files
 - Updated `react-i18next` to v18.0.4 in the demo website
+- Updated `cross-spawn` to v7.1.2 and `typescript-eslint` to v8.77.0 in the lockfile to resolve `pnpm audit` advisories
 
 ## [0.11.0] - 2026-08-12
 
